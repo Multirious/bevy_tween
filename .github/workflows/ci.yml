@@ -3,12 +3,12 @@ name: CI
 on:
   pull_request:
     branches: [ "main" ]
-  paths:
-    - 'examples/**'
-    - 'src/**'
-    - 'assets/**'
-    - 'bevy_tween_*/**'
-    - 'Cargo.lock'
+    paths:
+      - 'examples/**'
+      - 'src/**'
+      - 'assets/**'
+      - 'bevy_tween_*/**'
+      - 'Cargo.lock'
 
 env:
   CARGO_TERM_COLOR: always
