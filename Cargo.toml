@@ -29,7 +29,7 @@ bevy_tween = { version = "0.14.1", path = "." }
 tracing = { version = "0.1.41", features = ["std"] }
 
 [dependencies]
-bevy = { workspace = true, features = ["std", "bevy_curve"] }
+bevy = { workspace = true, features = ["std", "bevy_curve", "bevy_log"] }
 
 bevy_time_runner = { version = "0.8.0" }
 serde = { version = "1", features = ["derive"], optional = true }
@@ -93,13 +93,13 @@ path = "examples/demo/hold.rs"
 required-features = ["bevy_sprite", "bevy_asset"]
 
 [[example]]
-name = "event"
-path = "examples/demo/event.rs"
+name = "message"
+path = "examples/demo/message.rs"
 required-features = ["bevy_sprite", "bevy_asset"]
 
 [[example]]
-name = "entity_event"
-path = "examples/demo/entity_event.rs"
+name = "events"
+path = "examples/demo/events.rs"
 
 [[example]]
 name = "sprite_sheet"
